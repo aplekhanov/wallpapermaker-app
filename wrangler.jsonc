@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "wallpapermaker",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": false,
+  "routes": [{ "pattern": "wallpapermaker.aplekhanov.com", "custom_domain": true }],
+  // Static site only, there is no build step.
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

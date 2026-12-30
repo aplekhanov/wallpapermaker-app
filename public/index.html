@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wallpaper Maker: wallpapers you can change part by part</title>
+  <meta name="description" content="Tap the sun, the sky or the sand and give it another color. Add a calendar or your own words, and save the wallpaper for your iPhone or iPad.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wallpaper Maker">
+  <meta property="og:title" content="Wallpaper Maker: wallpapers you can change part by part">
+  <meta property="og:description" content="Tap the sun, the sky or the sand and give it another color. Add a calendar or your own words, and save the wallpaper for your iPhone or iPad.">
+  <meta property="og:url" content="https://wallpapermaker.aplekhanov.com/">
+  <meta property="og:image" content="https://wallpapermaker.aplekhanov.com/assets/social.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://wallpapermaker.aplekhanov.com/">
+  <link rel="icon" href="/assets/icon.png">
+  <link rel="apple-touch-icon" href="/assets/icon.png">
+  <link rel="preload" href="/assets/fonts/sn-pro.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <meta name="theme-color" content="#35276b">
+  <meta name="apple-itunes-app" content="app-id=1561718371">
+  <script src="/assets/scenes.js" defer></script>
+  <script src="/assets/site.js" defer></script>
+</head>
+<body class="landing">
+<section class="hero" id="top">
+  <canvas class="hero-back" aria-hidden="true"></canvas>
+  <h1>Tap <br>the sun.</h1>
+  <canvas class="hero-front" aria-hidden="true"></canvas>
+  <button type="button" class="sun-handle" aria-label="Sun. Tap to change its color. Drag it or use the arrow keys to move it."></button>
+  <header class="site-header">
+    <a class="logo" href="#top"><img src="/assets/icon.png" alt="" width="44" height="44">Wallpaper Maker</a>
+    <nav aria-label="Main"><a href="#gallery">Gallery</a><a href="#words">Words</a><a href="#screens">Screens</a></nav>
+    <a class="cta cta--small" href="https://apps.apple.com/app/id1561718371">Get the app</a>
+  </header>
+  <div class="hero-copy">
+    <p>Wallpaper Maker opens a wallpaper as parts. Tap the sun, the sky or the sand, and give it another color.</p>
+    <a class="cta" href="https://apps.apple.com/app/id1561718371">Get Wallpaper Maker</a>
+  </div>
+  <div class="panel" role="group" aria-label="Editor">
+    <div class="parts"><button type="button" data-part="sky" aria-pressed="false">Sky</button><button type="button" data-part="sun" aria-pressed="true">Sun</button><button type="button" data-part="sand" aria-pressed="false">Sand</button><button type="button" class="reset" data-reset disabled>Reset</button></div>
+    <div class="swatches"></div>
+  </div>
+  <div class="phone phone--hero" role="img" aria-label="An iPhone Lock Screen with the same wallpaper and a calendar of this month"><div class="screen"><canvas data-phone></canvas><div class="lock"><span data-today></span><b>9:41</b></div><div class="month" data-month></div></div></div>
+</section>
+
+<main>
+<section class="gallery" id="gallery">
+  <div class="gallery-head">
+    <h2>Start with one <br>you like.</h2>
+    <p>Each wallpaper in the Gallery is an original and comes in several color versions. New ones appear without an update of the app.</p>
+  </div>
+  <ul class="strip" tabindex="0" aria-label="Wallpapers">
+      <li><img src="/assets/wallpapers/misty-ridges-sunset.webp" alt="Misty Ridges wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Misty Ridges</h3><div class="dots" role="group" aria-label="Versions of Misty Ridges"><button type="button" style="--dot:#83999e" data-image="misty-ridges-mist" aria-label="Mist" aria-pressed="false"></button><button type="button" style="--dot:#7d4c68" data-image="misty-ridges-sunset" aria-label="Sunset" aria-pressed="true"></button><button type="button" style="--dot:#162335" data-image="misty-ridges-midnight" aria-label="Midnight" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/retro-stripes-sunny.webp" alt="Retro Stripes wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Retro Stripes</h3><div class="dots" role="group" aria-label="Versions of Retro Stripes"><button type="button" style="--dot:#e8bd90" data-image="retro-stripes-sunny" aria-label="Sunny" aria-pressed="true"></button><button type="button" style="--dot:#b1c6bc" data-image="retro-stripes-ocean" aria-label="Ocean" aria-pressed="false"></button><button type="button" style="--dot:#5d3840" data-image="retro-stripes-night" aria-label="Night" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/aurora-green.webp" alt="Aurora wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Aurora</h3><div class="dots" role="group" aria-label="Versions of Aurora"><button type="button" style="--dot:#1a4f4f" data-image="aurora-green" aria-label="Green" aria-pressed="true"></button><button type="button" style="--dot:#3e2c62" data-image="aurora-violet" aria-label="Violet" aria-pressed="false"></button><button type="button" style="--dot:#5b2a4b" data-image="aurora-rose" aria-label="Rose" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/marbles-candy.webp" alt="Marbles wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Marbles</h3><div class="dots" role="group" aria-label="Versions of Marbles"><button type="button" style="--dot:#cf9bbb" data-image="marbles-candy" aria-label="Candy" aria-pressed="true"></button><button type="button" style="--dot:#d2d3d7" data-image="marbles-milk" aria-label="Milk" aria-pressed="false"></button><button type="button" style="--dot:#20243f" data-image="marbles-midnight" aria-label="Midnight" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/winter-forest-blue.webp" alt="Winter Forest wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Winter Forest</h3><div class="dots" role="group" aria-label="Versions of Winter Forest"><button type="button" style="--dot:#334c72" data-image="winter-forest-blue" aria-label="Blue" aria-pressed="true"></button><button type="button" style="--dot:#7f5a83" data-image="winter-forest-rose" aria-label="Rose" aria-pressed="false"></button><button type="button" style="--dot:#294a43" data-image="winter-forest-green" aria-label="Green" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/scales-sea.webp" alt="Scales wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Scales</h3><div class="dots" role="group" aria-label="Versions of Scales"><button type="button" style="--dot:#458395" data-image="scales-sea" aria-label="Sea" aria-pressed="true"></button><button type="button" style="--dot:#dfa2b0" data-image="scales-sakura" aria-label="Sakura" aria-pressed="false"></button><button type="button" style="--dot:#1f1f20" data-image="scales-onyx" aria-label="Onyx" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/ringed-planet-amber.webp" alt="Ringed Planet wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Ringed Planet</h3><div class="dots" role="group" aria-label="Versions of Ringed Planet"><button type="button" style="--dot:#281e2c" data-image="ringed-planet-amber" aria-label="Amber" aria-pressed="true"></button><button type="button" style="--dot:#18273d" data-image="ringed-planet-ice" aria-label="Ice" aria-pressed="false"></button><button type="button" style="--dot:#32192c" data-image="ringed-planet-coral" aria-label="Coral" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/soft-glow-peach.webp" alt="Soft Glow wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Soft Glow</h3><div class="dots" role="group" aria-label="Versions of Soft Glow"><button type="button" style="--dot:#fcb9b2" data-image="soft-glow-peach" aria-label="Peach" aria-pressed="true"></button><button type="button" style="--dot:#73c5cb" data-image="soft-glow-lagoon" aria-label="Lagoon" aria-pressed="false"></button><button type="button" style="--dot:#854fc2" data-image="soft-glow-grape" aria-label="Grape" aria-pressed="false"></button><button type="button" style="--dot:#161b33" data-image="soft-glow-ink" aria-label="Ink" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/fireworks-gold.webp" alt="Fireworks wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Fireworks</h3><div class="dots" role="group" aria-label="Versions of Fireworks"><button type="button" style="--dot:#22243a" data-image="fireworks-gold" aria-label="Gold" aria-pressed="true"></button><button type="button" style="--dot:#2a1b41" data-image="fireworks-party" aria-label="Party" aria-pressed="false"></button><button type="button" style="--dot:#17342d" data-image="fireworks-emerald" aria-label="Emerald" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/terrazzo-vanilla.webp" alt="Terrazzo wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Terrazzo</h3><div class="dots" role="group" aria-label="Versions of Terrazzo"><button type="button" style="--dot:#e3d6c5" data-image="terrazzo-vanilla" aria-label="Vanilla" aria-pressed="true"></button><button type="button" style="--dot:#d4e1d4" data-image="terrazzo-mint" aria-label="Mint" aria-pressed="false"></button><button type="button" style="--dot:#4b484a" data-image="terrazzo-graphite" aria-label="Graphite" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/nebula-magenta.webp" alt="Nebula wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Nebula</h3><div class="dots" role="group" aria-label="Versions of Nebula"><button type="button" style="--dot:#34173b" data-image="nebula-magenta" aria-label="Magenta" aria-pressed="true"></button><button type="button" style="--dot:#13363e" data-image="nebula-teal" aria-label="Teal" aria-pressed="false"></button><button type="button" style="--dot:#411d13" data-image="nebula-ember" aria-label="Ember" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/milk-waves-strawberry.webp" alt="Milk Waves wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Milk Waves</h3><div class="dots" role="group" aria-label="Versions of Milk Waves"><button type="button" style="--dot:#fbd9da" data-image="milk-waves-strawberry" aria-label="Strawberry" aria-pressed="true"></button><button type="button" style="--dot:#dbe6c3" data-image="milk-waves-matcha" aria-label="Matcha" aria-pressed="false"></button><button type="button" style="--dot:#c0c9f5" data-image="milk-waves-blueberry" aria-label="Blueberry" aria-pressed="false"></button><button type="button" style="--dot:#8d6d5b" data-image="milk-waves-cocoa" aria-label="Cocoa" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/contours-paper.webp" alt="Contours wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Contours</h3><div class="dots" role="group" aria-label="Versions of Contours"><button type="button" style="--dot:#efe8d9" data-image="contours-paper" aria-label="Paper" aria-pressed="true"></button><button type="button" style="--dot:#242b35" data-image="contours-slate" aria-label="Slate" aria-pressed="false"></button><button type="button" style="--dot:#1b4437" data-image="contours-forest" aria-label="Forest" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/silk-black.webp" alt="Silk wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Silk</h3><div class="dots" role="group" aria-label="Versions of Silk"><button type="button" style="--dot:#242428" data-image="silk-black" aria-label="Black" aria-pressed="true"></button><button type="button" style="--dot:#172851" data-image="silk-navy" aria-label="Navy" aria-pressed="false"></button><button type="button" style="--dot:#541426" data-image="silk-wine" aria-label="Wine" aria-pressed="false"></button><button type="button" style="--dot:#6d4d1f" data-image="silk-gold" aria-label="Gold" aria-pressed="false"></button></div></li>
+      <li><img src="/assets/wallpapers/dunes-dusk.webp" alt="Dunes wallpaper" width="520" height="1130" loading="lazy" decoding="async"><h3>Dunes</h3><div class="dots" role="group" aria-label="Versions of Dunes"><button type="button" style="--dot:#a65d66" data-image="dunes-dusk" aria-label="Dusk" aria-pressed="true"></button><button type="button" style="--dot:#cab7a8" data-image="dunes-dawn" aria-label="Dawn" aria-pressed="false"></button><button type="button" style="--dot:#2a365d" data-image="dunes-night" aria-label="Night" aria-pressed="false"></button></div></li>
+  </ul>
+</section>
+
+<section class="words" id="words">
+  <canvas aria-hidden="true"></canvas>
+  <div class="words-main">
+    <p class="phrase" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Words on the wallpaper" spellcheck="false">Slow down.<br>Look up.</p>
+    <div class="fonts" role="group" aria-label="Font"><button type="button" data-font="serif" aria-pressed="true">Serif</button><button type="button" data-font="rounded" aria-pressed="false">Rounded</button><button type="button" data-font="system" aria-pressed="false">System</button><button type="button" data-font="mono" aria-pressed="false">Mono</button></div>
+  </div>
+  <div class="words-copy">
+    <h2>Write on it.</h2>
+    <p>These words are yours to change. In the app you can also add the date, this month or the next one, and drag it to the place you like.</p>
+  </div>
+</section>
+
+<section class="screens" id="screens">
+  <div class="screens-copy">
+    <h2>Sharp here. <br>Soft there.</h2>
+    <p>Keep the Lock Screen sharp and blur only the Home Screen, so the icons are easy to see. The app shows both before you save.</p>
+    <label class="slider"><span>Blur on the Home Screen</span><input type="range" min="0" max="100" value="55" data-blur></label>
+  </div>
+  <div class="phone phone--lock" role="img" aria-label="Lock Screen with a sharp wallpaper"><div class="screen"><canvas data-phone></canvas><div class="lock"><span data-today></span><b>9:41</b></div></div></div>
+  <div class="phone phone--home" role="img" aria-label="Home Screen with a blurred wallpaper"><div class="screen"><canvas data-phone data-soft></canvas><div class="icons"><svg class="w" viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v11H3zM12 10a3.500 3.500 0 1 0 0 7 3.500 3.500 0 0 0 0-7z"/></svg><svg class="k" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/></svg><svg class="w" viewBox="0 0 24 24"><path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12zM12 6.500a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5z"/></svg><svg class="s" viewBox="0 0 24 24"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><svg class="s" viewBox="0 0 24 24"><path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h3"/></svg><svg class="w" viewBox="0 0 24 24"><path d="M12 20S4 15 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/></svg><svg class="k" viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1zM12 6v14"/></svg><svg class="w" viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M19 5l-1.500 1.500M6.500 17.500L5 19"/></svg></div><div class="dock"><svg class="k" viewBox="0 0 24 24"><path d="M6 3h4l2 5-2.500 1.500a12 12 0 0 0 5 5L16 12l5 2v4a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg><svg class="w" viewBox="0 0 24 24"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg><svg class="s" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM15.500 8.500l-2 5-5 2 2-5z"/></svg><svg class="k" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M16 5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM8 15a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></div></div></div>
+</section>
+
+<section class="end">
+  <h2>Now make <br>yours.</h2>
+  <div class="end-main">
+    <p>Free. No ads, no account, no tracking.</p>
+    <a class="cta cta--large" href="https://apps.apple.com/app/id1561718371">Get Wallpaper Maker</a>
+  </div>
+  <div class="family">
+    <a href="https://apps.apple.com/app/id1662361696"><img src="/assets/moloko-icon.png" alt="" width="84" height="84"><span><b>moloko</b>Icons and themes to match</span></a>
+    <a href="https://widgetmaker.aplekhanov.com/"><img src="/assets/widget-icon.png" alt="" width="84" height="84"><span><b>Custom Widget</b>Widgets for the same screen</span></a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <span>Wallpaper Maker for iPhone and iPad. Requires iOS 17 or later.</span>
+  <nav aria-label="Footer"><a href="/privacy/">Privacy</a><a href="/support/">Support</a><a href="mailto:mail@aplekhanov.com">Contact</a></nav>
+</footer>
+</body>
+</html>

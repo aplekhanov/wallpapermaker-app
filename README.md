@@ -1,15 +1,20 @@
-# Wallpaper Maker
+# Wallpaper Maker website
 
-The website of [Wallpaper Maker](https://apps.apple.com/app/id1561718371) for iPhone and iPad: https://aplekhanov.github.io/wallpapermaker-app/
+The website of the app [Wallpaper Maker](https://apps.apple.com/app/id1561718371): https://wallpapermaker.aplekhanov.com
 
-Pick a wallpaper in the Gallery or start with a photo or a color. Change any part of it, add a calendar, and save it to Photos.
+| Path | Job |
+| --- | --- |
+| `public/` | The site: landing page, `/privacy/`, `/support/`. Plain HTML, CSS and JavaScript, no build step. |
+| `public/assets/scenes.js` | Draws the wallpapers Dunes and Milk Waves with WebGL. The shapes and the color rules are the ones of the app. |
+| `public/assets/site.js` | The editor on the first screen, the gallery, the words and the blur. |
+| `index.html`, `privacypolicy/` | Only for the old address on GitHub Pages. They lead to the new one. App versions up to 2026.1 link to `privacypolicy/`, so keep it. |
 
-![The website of Wallpaper Maker](assets/landing.png)
+## Publish
 
-## Change the website
+```sh
+npx wrangler deploy
+```
 
-- `_config.yml` has the texts, the features and the colors.
-- `_pages/privacypolicy.md` is the privacy policy. The app links to it.
-- `assets/screenshot` has the picture in the phone. Keep one file there.
+This puts `public/` on Cloudflare. A merge into `master` changes only the old address on GitHub Pages.
 
-GitHub Pages publishes the branch `master`. To see a change before that, run `jekyll serve`.
+The font files are Latin subsets of SN Pro, Source Serif 4 and Roboto Mono (SIL Open Font License 1.1).
