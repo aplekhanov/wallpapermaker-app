@@ -1,18 +1,18 @@
 #page title
-page_title                                :                                           # Automatically populates with app name if not set and if iOS app ID is set. Otherwise enter manually.
+page_title                                : Wallpaper Maker
 
 # App Info
 ios_app_id                                : 1561718371                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
 
-appstore_link                             :                                           # Automatically populates if not set and if iOS app ID is set. Otherwise enter manually.
+appstore_link                             : https://apps.apple.com/app/id1561718371
 playstore_link                            :                                           # Enter Google Play Store URL.
 presskit_download_link                    :                                           # Enter a link to downloadable file or (e.g. public Dropbox link to a .zip file). 
                                                                                       # Or upload your press kit file to assets and set path accordingly (e.g. "assets/your_press_kit.zip").
 
-app_icon                                  :                       # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
-app_name                                  :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : Create custom wallpaper easily and personalize your iPhone background.
+app_icon                                  : assets/icon.png
+app_name                                  : Wallpaper Maker
+app_price                                 : Free
+app_description                           : Wallpapers you can change part by part, with a calendar for your Lock Screen.
 
 enable_smart_app_banner                   : true                                      # Set to true to show a smart app banner at top of page on mobile devices.
 
@@ -34,17 +34,29 @@ youtube_username                          :
 # Feature List                            Edit, add or remove features to be presented.
 features                                  :
 
-  - title                                 : Customize Lock & Home Screens
-    description                           : Beautify your screens with exclusive wallpapers and backgrounds
-    fontawesome_icon_name                 : heart
+  - title                                 : Gallery
+    description                           : Original wallpapers in several color versions. New ones appear without an update of the app.
+    fontawesome_icon_name                 : images
 
-  - title                                 : Color Gradients
-    description                           : Hundreds of beautiful colors and fully customizable gradients 
+  - title                                 : Change Any Part
+    description                           : Tap the sun, the sky or a wave. Give it another color, move it, or hide it.
     fontawesome_icon_name                 : brush
-      
-  - title                                 : Pixel Perfect Crop and Blur
-    description                           : Create a smooth blurred background easily using blur tool
+
+  - title                                 : Calendar, Date or Text
+    description                           : Put this month, the date or your own words on the wallpaper.
+    fontawesome_icon_name                 : calendar-alt
+
+  - title                                 : Your Photos and Colors
+    description                           : Start with a photo, a gradient or a pattern. Blur and adjust it.
     fontawesome_icon_name                 : image
+
+  - title                                 : Preview
+    description                           : See the wallpaper with the clock of the Lock Screen and the icons of the Home Screen.
+    fontawesome_icon_name                 : mobile-alt
+
+  - title                                 : No Ads, No Tracking
+    description                           : The app is free and needs no account. Tips are optional.
+    fontawesome_icon_name                 : heart
 
 
 # Theme Settings

@@ -5,12 +5,22 @@ include_in_header: false
 ---
 
 **Last updated**  
-April 06 2021
+December 30 2026
 
 # Privacy Policy & Terms
 I take your privacy very seriously. I neither want nor need to know anything about your personal data. To that end I’ve designed the app from the ground up to ensure that your data stays completely private.
 
-Wallpaper Maker can optionally access some of your personal data for display within the app. This includes your photos. All of this access is handled using the standard iOS privacy prompts. If you give app access to this data it will be read and displayed only within the app.
+**Photos.** You can pick a photo for a wallpaper. The app gets only the photo that you pick. The app asks for permission to add pictures to Photos when you save a wallpaper. It cannot see your other photos.
+
+**Wallpapers.** The wallpapers that you make stay on your device.
+
+**Gallery.** From version 2026.1.1, the app downloads the wallpapers of the Gallery from content.molokoapp.com. The request contains no name, account or identifier of your device. As with every website, the server sees your IP address. Cloudflare hosts the server and uses the address to deliver the files.
+
+**Tips.** Tips are optional In-App Purchases. Apple processes the payment. I do not see your name or your payment details. The app keeps the total of your tips only on your device.
+
+**Feedback.** If you send me an email, I see your address and your message. I use them only to answer you.
+
+The app has no ads, no analytics and no tracking.
 
 I don’t want the responsibility of managing your data correctly, so I don’t collect it, which I think is better for both of us.
 
@@ -18,7 +28,7 @@ I don’t want the responsibility of managing your data correctly, so I don’t 
 
 ## Personally-Identifying Information
 
-The app does not gather or transmit any Personally-Identifying Information outside of your local device. It only stores preferences about the user interface within its local database.
+Except for the IP address in Gallery downloads, as described above, the app does not gather or transmit any Personally-Identifying Information outside of your local device. It stores your wallpapers, favorites and preferences only on the device.
 
 ## Business Transfers
 
@@ -34,4 +44,4 @@ You hereby indemnify us and undertake to keep us indemnified against any losses,
 
 Your continued use of the app will be regarded as acceptance of our practices around privacy and personal information. If you have any questions about it, feel free to contact me by mail@aplekhanov.com
 
-This policy is effective as of 06 April 2021.
+This policy is effective as of 30 December 2026.
